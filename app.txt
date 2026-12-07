@@ -17,6 +17,8 @@ st.insert(25);
 st.insert(3);
 st.insert(45);
 st.insert(23);
+for(auto x:st){
+cout<<x<<" ";
 >>>>>>> feature-login
 return 0;
 }
