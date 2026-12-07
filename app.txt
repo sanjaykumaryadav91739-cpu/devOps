@@ -1,6 +1,7 @@
 
 #include<iostream>
 <<<<<<< HEAD
+<<<<<<< HEAD
 #include<vector>
 using namsepace std;
 int main(){
@@ -23,5 +24,8 @@ st.insert(23);
 for(auto x:st){
 cout<<x<<" ";
 >>>>>>> feature-login
+=======
+
+>>>>>>> f461f26 (6th Commit c6)
 return 0;
 }
