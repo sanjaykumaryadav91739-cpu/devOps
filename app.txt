@@ -1,10 +1,22 @@
 
 #include<iostream>
+<<<<<<< HEAD
 #include<vector>
 using namsepace std;
 int main(){
 int n;
 cout<<"Enter size of vector";
 vector<int>v(n);
+=======
+#include<unordered_set>
+using namespace std;
+int main(){
+unordered_set<int>st;
+st.insert(23);
+st.insert(25);
+st.insert(3);
+st.insert(45);
+st.insert(23);
+>>>>>>> feature-login
 return 0;
 }
