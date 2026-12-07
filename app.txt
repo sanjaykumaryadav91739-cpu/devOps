@@ -3,6 +3,8 @@
 #include<vector>
 using namsepace std;
 int main(){
-
+int n;
+cout<<"Enter size of vector";
+vector<int>v(n);
 return 0;
 }
